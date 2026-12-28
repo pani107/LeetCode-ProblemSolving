@@ -425,4 +425,8 @@ learing with Knowledge
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pani107/LeetCode-ProblemSolving/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/pani107/LeetCode-ProblemSolving/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
